@@ -1,0 +1,9 @@
+﻿Lista,Título de la Tarjeta,Descripción
+Backlog,HU01 - Registrar inventario,Como Encargada de Inventario, quiero registrar productos con sus cantidades y características, para mantener actualizado el stock.
+Backlog,HU02 - Realizar pedido a proveedor,Como Encargada de Inventario, quiero generar pedidos a proveedores con productos y cantidades, para reabastecer el inventario.
+Backlog,HU03 - Verificar remisiones,Como Encargada de Inventario, quiero verificar que los productos recibidos coincidan con el pedido, para asegurar exactitud en el inventario.
+Backlog,HU04 - Enviar solicitud de distribución,Como Encargada de Inventario, quiero enviar solicitudes a Nacional para distribuir inventario, para que los productos lleguen a los puntos de venta.
+Backlog,HU05 - Coordinar distribución con Coltabaco,Como Proveedor, quiero coordinar la entrega con Coltabaco, para garantizar que los productos se distribuyan correctamente.
+Backlog,HU06 - Recibir inventario en puntos de venta,Como Punto de Venta, quiero registrar los productos recibidos de Coltabaco, para tener control de mi stock.
+Backlog,HU07 - Generar alertas de inventario bajo,Como Sistema, quiero notificar cuando el inventario esté bajo, para que se realicen pedidos a tiempo.
+Backlog,HU08 - Registrar traslados internos;Como Encargada de Inventario, quiero registrar movimientos internos de productos entre puntos de venta, para mantener el control exacto del stock.
